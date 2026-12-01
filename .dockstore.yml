@@ -1,5 +1,8 @@
 version: 1.2
 workflows:
-  - name: MujPrvniWorkflow
+  - name: ReorientSlow
     subclass: WDL
-    primaryDescriptorPath: /moje-prvni-wdl.wdl
+    primaryDescriptorPath: /ReorientSlow.wdl
+  - name: ReorientFast
+    subclass: WDL
+    primaryDescriptorPath: /ReorientFast.wdl
